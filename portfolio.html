@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     portfolio.html - PÁGINA: PORTFÓLIO
+     Portfólio Luiz Rogério | Engenharia de Software - UNINTER
+     Disciplina: Fundamentos da Programação Web
+     ============================================================ -->
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Luiz Rogério | Portfólio</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <!-- ==============================
+         CABEÇALHO E MENU DE NAVEGAÇÃO
+         ============================== -->
+    <header>
+        <nav>
+            <div class="logo">Luiz Rogério</div>
+
+            <button id="btn-menu" aria-label="Abrir menu">&#9776;</button>
+
+            <!-- Link ativo marcado diretamente no HTML -->
+            <ul id="menu-nav">
+                <li><a href="index.html">Sobre mim</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="portfolio.html" class="ativo">Portfólio</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+
+            <button id="btn-tema" aria-label="Alternar tema">&#127769;</button>
+        </nav>
+    </header>
+
+    <!-- ==============================
+         CONTEÚDO PRINCIPAL
+         ============================== -->
+    <main>
+
+        <!-- Título da página -->
+        <div class="pagina-titulo">
+            <h1>Portfólio</h1>
+        </div>
+
+        <div class="container">
+
+            <p class="secao-descricao">
+                Projetos acadêmicos e experiências práticas relacionados ao
+                <strong>desenvolvimento web</strong>, <strong>automação de processos</strong>,
+                <strong>análise de dados</strong> e aplicação da tecnologia no setor de
+                <strong>energias renováveis</strong>.
+            </p>
+
+            <!-- ==============================
+                 GRADE DE PROJETOS
+                 ============================== -->
+            <div class="portfolio-grid">
+
+                <!-- Projeto 1 -->
+                <article class="projeto-card">
+                    <div class="projeto-header">HTML &amp; CSS</div>
+                    <div class="projeto-corpo">
+                        <h3>Práticas 1 e 2 &mdash; HTML Básico</h3>
+                        <p>
+                            Estruturas HTML fundamentais: listas ordenadas e não ordenadas,
+                            tabelas, formulários e links. Seletores CSS, box model,
+                            float e position.
+                        </p>
+                        <div class="projeto-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Box Model</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Projeto 2 -->
+                <article class="projeto-card">
+                    <div class="projeto-header">CSS Avançado</div>
+                    <div class="projeto-corpo">
+                        <h3>Prática 3 &mdash; Navbar e Pseudoclasses</h3>
+                        <p>
+                            Menu de navegação horizontal com float e Flexbox.
+                            Pseudoclasses (:hover, :link, :visited) e
+                            pseudoelementos (::before, ::after).
+                        </p>
+                        <div class="projeto-tags">
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Pseudoclasses</span>
+                            <span class="tag">Float</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Projeto 3 -->
+                <article class="projeto-card">
+                    <div class="projeto-header">Layout</div>
+                    <div class="projeto-corpo">
+                        <h3>Prática 4 &mdash; Grid e Flexbox</h3>
+                        <p>
+                            Layout responsivo com CSS Grid Layout e Flexbox.
+                            Media queries para adaptação em diferentes dispositivos
+                            (Mobile First).
+                        </p>
+                        <div class="projeto-tags">
+                            <span class="tag">Grid</span>
+                            <span class="tag">Flexbox</span>
+                            <span class="tag">Responsivo</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Projeto 4 -->
+                <article class="projeto-card">
+                    <div class="projeto-header">JavaScript</div>
+                    <div class="projeto-corpo">
+                        <h3>Prática 5 &mdash; JavaScript Básico</h3>
+                        <p>
+                            Interações com o usuário: cálculo de área do círculo,
+                            validação de dados com if/else e contagem
+                            com laços for e while.
+                        </p>
+                        <div class="projeto-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Variáveis</span>
+                            <span class="tag">Loops</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Projeto 5 -->
+                <article class="projeto-card">
+                    <div class="projeto-header">JavaScript</div>
+                    <div class="projeto-corpo">
+                        <h3>Prática 6 &mdash; DOM e LocalStorage</h3>
+                        <p>
+                            Lista de tarefas dinâmica com manipulação do DOM.
+                            Transferência de dados entre páginas com LocalStorage.
+                        </p>
+                        <div class="projeto-tags">
+                            <span class="tag">DOM</span>
+                            <span class="tag">localStorage</span>
+                            <span class="tag">Eventos</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Projeto 6 -->
+                <article class="projeto-card">
+                    <div class="projeto-header">Portfólio</div>
+                    <div class="projeto-corpo">
+                        <h3>Atividade Prática Final &mdash; Este Portfólio</h3>
+                        <p>
+                            Portfólio online com 4 páginas separadas, desenvolvido com
+                            HTML5, CSS3 e JavaScript puros. Publicado no GitHub Pages.
+                        </p>
+                        <div class="projeto-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div><!-- fim .portfolio-grid -->
+
+            <!-- ==============================
+                PROJETOS E EXPERIÊNCIAS PRÁTICAS
+                ============================== -->
+
+            <h3 class="subtitulo">Projetos e Experiências Práticas</h3>
+
+            <div class="portfolio-grid">
+
+                <!-- Projeto Prático 1 -->
+                <article class="projeto-card">
+                    <div class="projeto-header">Automação</div>
+                    <div class="projeto-corpo">
+                        <h3>Automação de Relatórios Operacionais</h3>
+                        <p>
+                            Desenvolvimento de rotinas para organizar dados de
+                            <strong>geração</strong>, <strong>disponibilidade</strong> e
+                            <strong>performance</strong> de ativos renováveis.
+                        </p>
+                        <div class="projeto-tags">
+                            <span class="tag">Automação</span>
+                            <span class="tag">Relatórios</span>
+                            <span class="tag">Energia</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Projeto Prático 2 -->
+                <article class="projeto-card">
+                    <div class="projeto-header">Banco de Dados</div>
+                    <div class="projeto-corpo">
+                        <h3>Consulta e Tratamento de Dados com SQL</h3>
+                        <p>
+                            Criação de consultas em <strong>banco de dados MySQL</strong>
+                            para análise, organização e validação de informações operacionais.
+                        </p>
+                        <div class="projeto-tags">
+                            <span class="tag">SQL</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">Dados</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Projeto Prático 3 -->
+                <article class="projeto-card">
+                    <div class="projeto-header">Python</div>
+                    <div class="projeto-corpo">
+                        <h3>Scripts em Python para Análise de Dados</h3>
+                        <p>
+                            Utilização de <strong>Python</strong> e <strong>Pandas</strong>
+                            para limpeza, consolidação e validação de dados técnicos.
+                        </p>
+                        <div class="projeto-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Pandas</span>
+                            <span class="tag">Análise</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Projeto Prático 4 -->
+                <article class="projeto-card">
+                    <div class="projeto-header">VBA</div>
+                    <div class="projeto-corpo">
+                        <h3>Automatização de Planilhas com VBA</h3>
+                        <p>
+                            Desenvolvimento de <strong>macros em VBA</strong> para reduzir
+                            atividades manuais, padronizar relatórios e melhorar processos internos.
+                        </p>
+                        <div class="projeto-tags">
+                            <span class="tag">VBA</span>
+                            <span class="tag">Excel</span>
+                            <span class="tag">Macros</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Projeto Prático 5 -->
+                <article class="projeto-card">
+                    <div class="projeto-header">Portfólio</div>
+                    <div class="projeto-corpo">
+                        <h3>Portfólio Web Acadêmic</h3>
+                        <p>
+                            Site desenvolvido com <strong>HTML5</strong>, <strong>CSS3</strong>
+                            e <strong>JavaScript</strong> como atividade prática da disciplina
+                            de Fundamentos da Programação Web.
+                        </p>
+                        <div class="projeto-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div><!-- fim .portfolio-grid -->
+
+        </div><!-- fim .container -->
+    </main>
+
+    <!-- ==============================
+         RODÁPÉ
+         ============================== -->
+    <footer>
+        <p>&#169; 2025 Luiz Rogério &mdash; Engenharia de Software | UNINTER</p>
+        <p>Fundamentos da Programação Web</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

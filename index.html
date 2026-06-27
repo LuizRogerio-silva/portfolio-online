@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     index.html - PÁGINA: SOBRE MIM
+     Portfólio Luiz Rogério | Engenharia de Software - UNINTER
+     Disciplina: Fundamentos da Programação Web
+     ============================================================ -->
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Luiz Rogério | Sobre mim</title>
+    <!-- Vincula o CSS externo compartilhado por todas as páginas -->
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <!-- ==============================
+         CABEÇALHO E MENU DE NAVEGAÇÃO
+         Mesmo menu em todas as páginas 
+         ============================== -->
+    <header>
+        <nav>
+            <!-- Logo -->
+            <div class="logo">Luiz Rogério</div>
+
+            <!-- Botão hamburguer para mobile  -->
+            <button id="btn-menu" aria-label="Abrir menu">&#9776;</button>
+
+            <!-- Link ativo marcado diretamente no HTML -->
+            <ul id="menu-nav">
+                <li><a href="index.html" class="ativo">Sobre mim</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="portfolio.html">Portfólio</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+
+            <!-- Botão para alternar tema claro/escuro -->
+            <button id="btn-tema" aria-label="Alternar tema">&#127769;</button>
+        </nav>
+    </header>
+
+    <!-- ==============================
+         CONTEÚDO PRINCIPAL 
+         ============================== -->
+    <main>
+
+        <!-- Título da página com fundo colorido -->
+        <div class="pagina-titulo">
+            <h1>Sobre mim</h1>
+        </div>
+
+        <div class="container">
+
+            <!-- Hero: avatar + apresentação rápida -->
+            <div class="sobre-hero">
+                <!-- Avatar com iniciais -->
+                <div class="sobre-avatar">LR</div>
+                <div class="sobre-hero-texto">
+                    <h2>Luiz Rogério dos Santo Silva</h2>
+                    <p>Engenharia de Software &mdash; UNINTER &nbsp;|&nbsp; Ibitu Energia</p>
+                </div>
+            </div>
+
+            <!-- Conteúdo em duas colunas com Flexbox -->
+            <div class="sobre-conteudo">
+
+                <!-- Coluna de texto principal -->
+                <div class="sobre-texto">
+                <p>
+                    Olá! Sou <strong>Luiz Rogério</strong>, profissional a mais de 10 anos na área de
+                    <strong>energias renováveis</strong> e agora estudante de
+                    <strong>Engenharia de Software</strong> pela <strong>UNINTER</strong>.
+                </p>
+
+                <p>
+                    Atuo com <strong>análise de performance</strong> no setor de
+                    <strong>geração de energia renovável</strong>, apoiando atividades
+                    relacionadas ao acompanhamento de <strong>usinas eólicas e solares</strong>,
+                    <strong>disponibilidade operacional</strong>, <strong>tratamento de dados</strong>,
+                    <strong>relatórios técnicos</strong> e <strong>automações</strong> voltadas para
+                    melhoria dos processos internos.
+                </p>
+
+                <p>
+                    Minha rotina profissional envolve o uso de ferramentas como
+                    <strong>Excel avançado</strong>, <strong>VBA</strong>, <strong>SQL</strong>,
+                    <strong>Python</strong>, <strong>bancos de dados MySQL</strong> e
+                    <strong>análise de dados com bibliotecas como Pandas</strong>. Também desenvolvo
+                    rotinas para <strong>coleta</strong>, <strong>organização</strong>,
+                    <strong>validação</strong> e <strong>consolidação de informações operacionais</strong>,
+                    buscando transformar dados brutos em informações úteis para
+                    <strong>tomada de decisão</strong>.
+                </p>
+
+                <p>
+                    Tenho interesse em unir minha experiência no <strong>setor elétrico</strong>
+                    com a área de <strong>desenvolvimento de software</strong>, criando soluções
+                    que melhorem a <strong>confiabilidade das informações</strong>, reduzam
+                    <strong>atividades manuais</strong> e tornem os processos mais
+                    <strong>rápidos</strong>, <strong>organizados</strong> e <strong>eficientes</strong>.
+                </p>
+
+                    <p>
+                        Atuo na <strong>Ibitu Energia</strong>, onde tenho desenvolvido habilidades
+                        tanto no setor energético quanto na área de tecnologia da informação,
+                        buscando sempre aliar inovação às demandas do negócio.
+                    </p>
+                    <p>
+                        Sou apaixonado por tecnologia e desenvolvimento de software, sempre em busca
+                        de aprimorar meus conhecimentos e criar soluções eficientes e modernas.
+                    </p>
+
+                    <h3>Hobbies e Interesses</h3>
+                    <!-- Lista não ordenada sem marcador padrão -->
+                    <!-- Marcador customizado -->
+                    <ul class="lista-hobbies">
+                        <li>Desenvolvimento de sistemas e automações com Python, SQL e VBA</li>
+                        <li>Análise de dados aplicados ao setor de energias renováveis</li>
+                        <li>Banco de dados, relatórios operacionais e melhoria de processos</li>
+                        <li>Impressão 3D, modelagem de peças e projetos artesanais</li>
+                        <li>Tecnologia, inovação e soluções práticas para o dia a dia profissional</li>                        
+                    </ul>
+                </div>
+
+                <!-- Coluna de cards de contato rápido -->
+                <div class="sobre-info">
+                    <div class="info-card">
+                        <span class="info-icon">&#128231;</span>
+                        <p>lrogerios156@gmail.com</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="info-icon">&#127891;</span>
+                        <p>Engenharia de Software &mdash; UNINTER</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="info-icon">&#128188;</span>
+                        <p>Ibitu Energia</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="info-icon">&#127758;</span>
+                        <p>Brasil</p>
+                    </div>
+                </div>
+
+            </div><!-- fim .sobre-conteudo -->
+        </div><!-- fim .container -->
+    </main>
+
+    <!-- ==============================
+         RODAPÉ 
+         ============================== -->
+    <footer>
+        <p>&#169; 2025 Luiz Rogério &mdash; Engenharia de Software | UNINTER</p>
+        <p>Fundamentos da Programação Web</p>
+    </footer>
+
+    <!-- JS externo compartilhado ao final do body -->
+    <script src="script.js"></script>
+
+</body>
+</html>

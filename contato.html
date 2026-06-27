@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     contato.html - PÁGINA: CONTATO
+     Portfólio Luiz Rogério | Engenharia de Software - UNINTER
+     Disciplina: Fundamentos da Programação Web
+     ============================================================ -->
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Luiz Rogério | Contato</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <!-- ==============================
+         CABEÇALHO E MENU DE NAVEGAÇÃO
+         Idêntico em todas as páginas 
+         ============================== -->
+    <header>
+        <nav>
+            <div class="logo">Luiz Rogério</div>
+
+            <button id="btn-menu" aria-label="Abrir menu">&#9776;</button>
+
+            <!-- Link ativo marcado diretamente no HTML -->
+            <ul id="menu-nav">
+                <li><a href="index.html">Sobre mim</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="portfolio.html">Portfólio</a></li>
+                <li><a href="contato.html" class="ativo">Contato</a></li>
+            </ul>
+
+            <button id="btn-tema" aria-label="Alternar tema">&#127769;</button>
+        </nav>
+    </header>
+
+    <!-- ==============================
+         CONTEÚDO PRINCIPAL
+         ============================== -->
+    <main>
+
+        <!-- Título da página -->
+        <div class="pagina-titulo">
+            <h1>Contato</h1>
+        </div>
+
+        <div class="container">
+
+            <!-- ==============================
+                 LAYOUT EM DUAS COLUNAS                 
+                 ============================== -->
+            <div class="contato-conteudo">
+
+                <!-- Coluna de informações de contato -->
+                <div class="contato-info">
+                    <h3>Vamos conversar!</h3>
+                    <p>
+                        Entre em contato para dúvidas, colaborações ou oportunidades
+                        profissionais. Responderei o mais breve possível.
+                    </p>
+
+                    <!-- Itens de contato -->
+                    <div class="contato-item">
+                        <span>&#128231;</span>
+                        <span>lrogerios156@gmail.com</span>
+                    </div>
+                    <div class="contato-item">
+                        <span>&#127891;</span>
+                        <span>Engenharia de Software &mdash; UNINTER</span>
+                    </div>
+                    <div class="contato-item">
+                        <span>&#127758;</span>
+                        <span>Brasil</span>
+                    </div>
+                </div>
+
+                <!-- ==============================
+                     FORMULÁRIO DE CONTATO 
+                     ============================== -->
+                <form id="form-contato">
+
+                    <!-- Campo Nome -->
+                    <div class="campo-grupo">
+                        <label for="nome">Nome *</label>
+                        <input type="text" id="nome" name="nome"
+                               placeholder="Seu nome completo">
+                        <!-- Span de erro preenchido pelo JavaScript -->
+                        <span class="erro" id="erro-nome"></span>
+                    </div>
+
+                    <!-- Campo E-mail -->
+                    <div class="campo-grupo">
+                        <label for="email">E-mail *</label>
+                        <input type="email" id="email" name="email"
+                               placeholder="seu@email.com">
+                        <span class="erro" id="erro-email"></span>
+                    </div>
+
+                    <!-- Campo Mensagem -->
+                    <div class="campo-grupo">
+                        <label for="mensagem">Mensagem *</label>
+                        <textarea id="mensagem" name="mensagem" rows="5"
+                                  placeholder="Escreva sua mensagem aqui..."></textarea>
+                        <span class="erro" id="erro-mensagem"></span>
+                    </div>
+
+                    <!-- Botão de envio -->
+                    <button type="button" id="btn-enviar" class="btn-enviar">Enviar Mensagem</button>
+
+                    <!-- Mensagem de sucesso -->
+                    <div id="msg-sucesso" class="msg-sucesso"></div>
+
+                </form>
+
+            </div><!-- fim .contato-conteudo -->
+        </div><!-- fim .container -->
+    </main>
+
+    <!-- ==============================
+         RODAPÉ
+         ============================== -->
+    <footer>
+        <p>&#169; 2025 Luiz Rogério &mdash; Engenharia de Software | UNINTER</p>
+            <footer>
+        <p>&#169; 2025 Luiz Rogério &mdash; Engenharia de Software | UNINTER</p>
+        <p>Fundamentos da Programação Web</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
